@@ -29,3 +29,4 @@ The remaining clock property of the merged trace, the Trace length is the larges
     • in the code (print out warning once when unsupported records are present)
 -->
 ### Transformation of global definitions and their IDs
+There are several global definitions which are related/depended on other global definitions. In the case of string definitions, string IDs are part of almost all other global definitions. Hence, we come up with the proper transformation logic/mapping for the respective global definitions. The transformation logic/mapping make sure the definitions are modified with respect to the previous trace and 
