@@ -3,7 +3,8 @@ Otf2Merger v0.1 is a post-processing tool which unifies multiple OTF2 traces in 
 
 ### Not supported Features
 * Cuda GPU support is under testing
-* RMA global definitions and events not supported
-* Calling contexts not supported
-* Metrics not supported
+* RMA global definitions and events
+* Calling contexts
+* Metrics
+* Cart dimensions and topologies 
 
