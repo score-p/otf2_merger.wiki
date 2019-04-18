@@ -29,9 +29,3 @@ The remaining clock property of the merged trace, the Trace length is the larges
     • in the code (print out warning once when unsupported records are present)
 -->
 ### Transformation of global definitions and their IDs
-
-### Warnings
-* Cuda GPU support is under testing
-* RMA global definitions and events not supported
-* Metrics not supported
-
