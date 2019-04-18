@@ -32,4 +32,4 @@ The remaining clock property of the merged trace, the Trace length is the larges
 There are several global definitions which are related/depended on other global definitions. In the case of string definitions, string IDs are part of almost all other global definitions. Hence, we come up with the proper transformation logic/mapping for the respective global definitions. The transformation logic/mapping make sure the definitions are modified with respect to the previous trace and other depended global definitions. To deep-dive, a user can also look on source code ("maps.cpp" and "maps.h").
 
 ### Event Definitions
-The event definitions consist of several events which are depended on locations. Therefore,
+The event definitions consist of several events which are depended on locations. Therefore, each location creates its own event file which merger reads. The read event definitions go through the transformation logic/mapping and directly written out in the new location event file.
